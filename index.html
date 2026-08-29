@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya Shivadtt Korpakwad | Full Stack Developer & UI/UX Designer</title>
+    <meta name="description" content="Portfolio of Aditya Shivadtt Korpakwad - Full Stack Developer specializing in modern web technologies, UI/UX design, and creating exceptional digital experiences.">
+    <meta name="keywords" content="Full Stack Developer, Web Developer, UI/UX Designer, React, JavaScript, Portfolio">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Raleway:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+</head>
+<body data-theme="light">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-bracket">&lt;</span>Aditya<span class="logo-dot">/</span><span class="logo-bracket">&gt;</span>
+            </a>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="about.html"><i class="fas fa-user"></i> About</a></li>
+                <li><a href="projects.html"><i class="fas fa-briefcase"></i> Projects</a></li>
+                <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle Dark Mode">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Particle Background -->
+    <div class="particles-js" id="particles-js"></div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="typing-container">
+                    <h4 class="subtitle animate-text">
+                        <span class="wave">👋</span> Hello, I'm
+                    </h4>
+                </div>
+                <h1 class="title animate-text">
+                    Aditya Shivadtt <span class="highlight gradient-text">Korpakwad</span>
+                </h1>
+                <h2 class="role animate-text">
+                    <span class="typing-text" id="typingText"></span>
+                    <span class="cursor">|</span>
+                </h2>
+                <p class="description animate-text">
+                    🚀 Full Stack Developer passionate about building exceptional digital experiences. 
+                    Specialized in modern web technologies, clean architecture, and pixel-perfect UI implementations.
+                </p>
+                <div class="cta-buttons animate-buttons">
+                    <a href="projects.html" class="btn btn-primary">
+                        <span>View My Work</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Let's Talk</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </a>
+                    <a href="assets/resume.pdf" download class="btn btn-outline">
+                        <span>Download CV</span>
+                        <i class="fas fa-download"></i>
+                    </a>
+                </div>
+                <div class="hero-social">
+                    <a href="https://github.com/A14122003" target="_blank" rel="noopener" class="social-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/aditya-korpakwad-777172328" target="_blank" rel="noopener" class="social-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://twitter.com/yourusername" target="_blank" rel="noopener" class="social-link">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="mailto:aditya.korpakwad@email.com" class="social-link">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <div class="profile-frame">
+                        <div class="profile-shape"></div>
+                        <img src="assets/images/profile.jpg" alt="Aditya Shivadtt Korpakwad" class="profile-img">
+                        <div class="frame-decoration"></div>
+                        <div class="floating-tech tech-1"><i class="fab fa-react"></i></div>
+                        <div class="floating-tech tech-2"><i class="fab fa-js"></i></div>
+                        <div class="floating-tech tech-3"><i class="fab fa-node"></i></div>
+                        <div class="floating-tech tech-4"><i class="fab fa-python"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <div class="arrow">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Counter Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="stat-number" data-count="50">0</div>
+                    <div class="stat-label">Projects Completed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-number" data-count="30">0</div>
+                    <div class="stat-label">Happy Clients</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="stat-number" data-count="15">0</div>
+                    <div class="stat-label">Awards Won</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <div class="stat-number" data-count="1000">0</div>
+                    <div class="stat-label">Cups of Coffee</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">02.</span> My <span class="highlight gradient-text">Skills</span>
+                </h2>
+                <p class="section-subtitle">Technologies and tools I work with</p>
+            </div>
+            
+            <!-- Skills Categories -->
+            <div class="skills-categories">
+                <button class="skill-filter-btn active" data-category="all">All Skills</button>
+                <button class="skill-filter-btn" data-category="frontend">Frontend</button>
+                <button class="skill-filter-btn" data-category="backend">Backend</button>
+                <button class="skill-filter-btn" data-category="tools">Tools & Others</button>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Frontend Skills -->
+                <div class="skill-card glass-effect" data-category="frontend">
+                    <div class="skill-icon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3>HTML5</h3>
+                    <p>Semantic markup, accessibility standards, and modern HTML best practices.</p>
+                    <div class="skill-level">
+                        <div class="level-bar" data-level="95"></div>
+                        <span class="level-percent">95%</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card glass-effect" data-category="frontend">
+                    <div class="skill-icon">
+                        <i class="fab fa-css3-alt"></i>
+                    </div>
+                    <h3>CSS3 & SASS</h3>
+                    <p>Responsive design, animations, Flexbox, Grid, and CSS preprocessing.</p>
+                    <div class="skill-level">
+                        <div class="level-bar" data-level="90"></div>
+                        <span class="level-percent">90%</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card glass-effect" data-category="frontend">
+                    <div class="skill-icon">
+                        <i class="fab fa-js"></i>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <p>ES6+, DOM manipulation, Async/Await, and modern JS patterns.</p>
+                    <div class="skill-level">
+                        <div class="level-bar" data-level="88"></div>
+                        <span class="level-percent">88%</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card glass-effect" data-category="frontend">
+                    <div class="skill-icon">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <h3>React.js</h3>
+                    <p>Hooks, Context API, Redux, and building scalable component architectures.</p>
+                    <div class="skill-level">
+                        <div class="level-bar" data-level="85"></div>
+                        <span class="level-percent">85%</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-effect" data-category="frontend">
+                    <div class="skill-icon">
+                        <i class="fab fa-vuejs"></i>
+                    </div>
+                    <h3>Vue.js</h3>
+                    <p>Vue 3, Composition API, Vuex, and progressive web applications.</p>
+                    <div class="skill-level">
+                        <div class="level-bar" data-level="75"></div>
+                        <span class="level-percent">75%</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-effect" data-category="frontend">
+                    <div class="skill-icon">
+                        <i class="fab fa-bootstrap"></i>
+                    </div>
+                    <h3>Tailwind & Bootstrap</h3>
+                    <p>Utility-first CSS frameworks for rapid UI development.</p>
+                    <div class="skill-level">
+                        <div class="level-bar" data-level="92"></div>
+                        <span class="level-percent">92%</span>
+                    </div>
+                </div>
+
+                <!-- Backend Skills -->
+                <div class="skill-card glass-effect" data-category="backend">
+                    <div class="skill-icon">
+                        <i class="fab fa-node"></i>
+                    </div>
+                    <h3>Node.js</h3>
+                    <p>Express.js, RESTful APIs, and server-side JavaScript development.</p>
+                    <div class="skill-level">
+                        <div class="level-bar" data-level="82"></div>
+                        <span class="level-percent">82%</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-effect" data-category="backend">
+                    <div class="skill-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3>Python</h3>
+                    <p>GUI applications with Tkinter, data processing, game development, and automation scripts.</p>
+                    <div class="skill-level">
+                        <div class="level-bar" data-level="85"></div>
+                        <span class="level-percent">85%</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card glass-effect" data-category="backend">
+                    <div class="skill-icon">
+                        <i class="fab fa-java"></i>
+                    </div>
+                    <h3>Java</h3>
+                    <p>Object-oriented programming, Swing GUI applications, and game development.</p>
+                    <div class="skill-level">
+                        <div class="level-bar" data-level="80"></div>
+                        <span class="level-percent">80%</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-effect" data-category="backend">
+                    <div class="skill-icon">
+                        <i class="fab fa-php"></i>
+                    </div>
+                    <h3>PHP & MySQL</h3>
+                    <p>Server-side scripting, database management, and e-commerce web applications.</p>
+                    <div class="skill-level">
+                        <div class="level-bar" data-level="78"></div>
+                        <span class="level-percent">78%</span>
+                    </div>
+                </div>
+
+                <!-- Tools & Others -->
+                <div class="skill-card glass-effect" data-category="tools">
+                    <div class="skill-icon">
+                        <i class="fab fa-git-alt"></i>
+                    </div>
+                    <h3>Git & GitHub</h3>
+                    <p>Version control, collaboration, CI/CD, and code review workflows.</p>
+                    <div class="skill-level">
+                        <div class="level-bar" data-level="90"></div>
+                        <span class="level-percent">90%</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-effect" data-category="tools">
+                    <div class="skill-icon">
+                        <i class="fab fa-figma"></i>
+                    </div>
+                    <h3>Figma & UI/UX</h3>
+                    <p>Prototyping, wireframing, user research, and design systems.</p>
+                    <div class="skill-level">
+                        <div class="level-bar" data-level="85"></div>
+                        <span class="level-percent">85%</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-effect" data-category="tools">
+                    <div class="skill-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Responsive Design</h3>
+                    <p>Mobile-first approach, cross-browser compatibility, and performance optimization.</p>
+                    <div class="skill-level">
+                        <div class="level-bar" data-level="95"></div>
+                        <span class="level-percent">95%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Preview -->
+    <section class="featured-projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">03.</span> Featured <span class="highlight gradient-text">Projects</span>
+                </h2>
+                <p class="section-subtitle">Some of my recent work</p>
+            </div>
+            
+            <div class="featured-projects-grid">
+                <div class="featured-project-card">
+                    <div class="project-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600" alt="Stock Portfolio Tracker">
+                        <div class="project-overlay-hover">
+                            <a href="https://github.com/A14122003/CodeAlpha_stock_portfolio_-tracker" target="_blank" class="view-project-btn">View on GitHub <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-details">
+                        <span class="project-category">Python Application</span>
+                        <h3>Stock Portfolio Tracker</h3>
+                        <p>Track and manage stock portfolios with real-time calculations, quantity tracking, and CSV export capabilities using Python Tkinter.</p>
+                        <div class="project-stack">
+                            <span>Python</span>
+                            <span>Tkinter</span>
+                            <span>CSV</span>
+                            <span>GUI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="featured-project-card">
+                    <div class="project-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=600" alt="Chocolate Shop">
+                        <div class="project-overlay-hover">
+                            <a href="https://github.com/A14122003/chobolate-shop_website" target="_blank" class="view-project-btn">View on GitHub <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-details">
+                        <span class="project-category">Web Development</span>
+                        <h3>Chocolate Shop E-commerce</h3>
+                        <p>Full-featured e-commerce platform for a chocolate shop with shopping cart, user authentication, and order management.</p>
+                        <div class="project-stack">
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="featured-project-card">
+                    <div class="project-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=600" alt="Hangman Game">
+                        <div class="project-overlay-hover">
+                            <a href="https://github.com/A14122003/CodeAlpha_hangman_game" target="_blank" class="view-project-btn">View on GitHub <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-details">
+                        <span class="project-category">Game Development</span>
+                        <h3>Hangman Game</h3>
+                        <p>Interactive word-guessing game with GUI interface, random word selection, and visual feedback for wrong guesses.</p>
+                        <div class="project-stack">
+                            <span>Python</span>
+                            <span>Tkinter</span>
+                            <span>GUI</span>
+                            <span>Game Logic</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="view-all-projects">
+                <a href="projects.html" class="btn btn-primary">
+                    <span>View All Projects</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="contact">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Let's Build Something <span class="gradient-text">Amazing</span> Together</h2>
+                <p class="cta-description">I'm always interested in hearing about new projects and opportunities. Whether you have a question or just want to say hi, feel free to reach out!</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary btn-lg">
+                        <span>Get In Touch</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </a>
+                    <a href="mailto:aditya.korpakwad@email.com" class="btn btn-secondary btn-lg">
+                        <span>Send Email</span>
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-bracket">&lt;</span>Aditya<span class="logo-dot">/</span><span class="logo-bracket">&gt;</span>
+                    </a>
+                    <p>Building digital experiences with passion and precision. Transforming ideas into elegant, functional, and impactful solutions.</p>
+                    <div class="footer-newsletter">
+                        <h4>Stay Updated</h4>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Enter your email" required>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right"></i> About</a></li>
+                        <li><a href="projects.html"><i class="fas fa-chevron-right"></i> Projects</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                        <li><a href="assets/resume.pdf" download><i class="fas fa-chevron-right"></i> Download CV</a></li>
+                    </ul>
+                </div>
+                <div class="footer-services">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><i class="fas fa-chevron-right"></i> Web Development</li>
+                        <li><i class="fas fa-chevron-right"></i> UI/UX Design</li>
+                        <li><i class="fas fa-chevron-right"></i> Mobile Apps</li>
+                        <li><i class="fas fa-chevron-right"></i> Consulting</li>
+                        <li><i class="fas fa-chevron-right"></i> Maintenance</li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3>Connect With Me</h3>
+                    <div class="social-icons">
+                        <a href="https://github.com/A14122003" target="_blank" rel="noopener" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/aditya-korpakwad-777172328" target="_blank" rel="noopener" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://twitter.com/yourusername" target="_blank" rel="noopener" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://instagram.com/yourusername" target="_blank" rel="noopener" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://codepen.io/yourusername" target="_blank" rel="noopener" aria-label="CodePen">
+                            <i class="fab fa-codepen"></i>
+                        </a>
+                    </div>
+                    <div class="footer-contact-info">
+                        <p><i class="fas fa-envelope"></i> aditya.korpakwad@email.com</p>
+                        <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                        <p><i class="fas fa-map-marker-alt"></i> India</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Aditya Shivadtt Korpakwad. All rights reserved.</p>
+                <p class="footer-tagline">Designed & Built with <i class="fas fa-heart"></i> by Aditya</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
