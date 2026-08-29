@@ -287,17 +287,54 @@ img {
     font-weight: 800;
     color: var(--dark-color);
     transition: var(--transition);
+    display: flex;
+    align-items: center;
 }
 
-.logo-bracket {
-    color: var(--primary-color);
-    font-size: 2rem;
+.logo-letter {
+    font-size: 2.5rem;
+    font-weight: 900;
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    display: inline-block;
+    animation: letterPulse 2s ease-in-out infinite;
+}
+
+@keyframes letterPulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
 }
 
 .logo-dot {
     color: var(--secondary-color);
     font-weight: 900;
-    margin: 0 3px;
+    font-size: 2rem;
+    margin-left: 2px;
+}
+
+.animated-letter {
+    display: inline-block;
+    font-size: 5rem;
+    animation: letterFloat 3s ease-in-out infinite;
+    text-shadow: 0 5px 15px rgba(108, 99, 255, 0.3);
+}
+
+@keyframes letterFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+    25% {
+        transform: translateY(-10px) rotate(5deg);
+    }
+    75% {
+        transform: translateY(-5px) rotate(-5deg);
+    }
 }
 
 .logo:hover {
